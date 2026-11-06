@@ -41,7 +41,7 @@ ifndef MARCH
 MARCH:=native
 endif # !MARCH
 ifeq ($(shell uname -m),ppc64le)
-OPTFLAGS=-mcpu=$(MARCH) -mpower8-fusion -mtraceback=full
+OPTFLAGS=-mcpu=$(MARCH) -mtraceback=full
 else # x86_64
 OPTFLAGS=-march=$(MARCH)
 ifeq ($(ARCH),Darwin)
