@@ -17,7 +17,7 @@ ARFLAGS:=rsv
 ifndef MARCH
 MARCH:=native
 endif # !MARCH
-CPUFLAGS=-DUSE_NVIDIA -DUSE_X64 -DQX_WP=$(WP) -m64 -mp -fpic -Mframe -Meh_frame -Minfo -tp=$(MARCH) -nvmalloc -traceback
+CPUFLAGS=-DUSE_NVIDIA -DUSE_X64 -DQX_WP=$(WP) -m64 -mp -fpic -Mframe -Minfo -tp=$(MARCH) -nvmalloc -traceback
 ifeq ($(ABI),lp64)
 CPUFLAGS += -DVN_INTEGER_KIND=4
 endif # lp64
@@ -37,7 +37,7 @@ OPTFFLAGS:=$(OPTFLAGS)
 OPTCFLAGS:=$(OPTFLAGS)
 DBGFLAGS:=-DNDEBUG
 DBGFFLAGS:=$(DBGFLAGS)
-DBGCFLAGS:=$(DBGFLAGS) --diag_suppress set_but_not_used
+DBGCFLAGS:=$(DBGFLAGS) --diag_remark set_but_not_used
 FPUFFLAGS:=$(FPUFLAGS)
 FPUCFLAGS:=$(FPUFLAGS)
 else # DEBUG
