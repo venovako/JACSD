@@ -31,7 +31,7 @@ FORFLAGS=$(CPUFLAGS) -standard-semantics -threads
 ifneq ($(ABI),lp64)
 FORFLAGS += -i8
 endif # ilp64
-C18FLAGS:=$(CPUFLAGS) -std=c18
+C18FLAGS:=$(CPUFLAGS) -std=gnu2x
 FPUFLAGS:=-fp-model=$(FP) -fp-speculation=safe -fma -fprotect-parens -no-ftz -fimf-precision=high
 FPUFFLAGS=$(FPUFLAGS)
 FPUCFLAGS:=$(FPUFLAGS)

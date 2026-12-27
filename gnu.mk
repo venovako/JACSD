@@ -27,7 +27,7 @@ FORFLAGS=-cpp $(CPUFLAGS) -ffree-line-length-none -fstack-arrays
 ifneq ($(ABI),lp64)
 FORFLAGS += -fdefault-integer-8
 endif # ilp64
-C18FLAGS:=$(CPUFLAGS) -std=gnu18
+C18FLAGS:=$(CPUFLAGS) -std=gnu23
 ifeq ($(ARCH),Darwin)
 ifndef GNU
 GNU:=-8

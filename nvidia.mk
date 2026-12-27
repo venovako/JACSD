@@ -26,7 +26,7 @@ FORFLAGS=$(CPUFLAGS) -Mdclchk -Mlarge_arrays -Mrecursive -Mstack_arrays
 ifeq ($(ABI),ilp64)
 FORFLAGS += -i8
 endif # ilp64
-C18FLAGS:=$(CPUFLAGS) -c18
+C18FLAGS:=$(CPUFLAGS) -std=gnu23
 CC:=nvc
 FC:=nvfortran
 CXX:=nvc++

@@ -40,7 +40,7 @@ FORFLAGS=$(CPUFLAGS) -standard-semantics -threads
 ifneq ($(ABI),lp64)
 FORFLAGS += -i8
 endif # ilp64
-C18FLAGS:=$(CPUFLAGS) -std=gnu18
+C18FLAGS:=$(CPUFLAGS) -std=gnu2x
 FPUFLAGS=-fp-model $(FP) -fprotect-parens -fma -no-ftz -no-complex-limited-range -no-fast-transcendentals -prec-div -prec-sqrt
 ifeq ($(FP),strict)
 FPUFLAGS += -fp-stack-check
